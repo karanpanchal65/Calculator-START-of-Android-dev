@@ -2,4 +2,37 @@
 <resources>
     <style name="Theme.NewStart" parent="Theme.AppCompat.DayNight.NoActionBar">
     </style>
+    <style name="CalculatorButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/landscape_button_height</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginEnd">@dimen/button_margin</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="CalculatorRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_marginBottom">@dimen/button_margin</item>
+    </style>
+
+    <style name="ScientificButton" parent="CalculatorButton">
+        <item name="android:background">@drawable/button_background_gray</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="GrayButton" parent="CalculatorButton">
+        <item name="android:background">@drawable/button_background_gray</item>
+    </style>
+
+    <style name="DarkButton" parent="CalculatorButton">
+        <item name="android:background">@drawable/button_background_dark</item>
+    </style>
+
+    <style name="OrangeButton" parent="CalculatorButton">
+        <item name="android:background">@drawable/button_background_orange</item>
+        <item name="android:textSize">32sp</item>
+    </style>
 </resources>
